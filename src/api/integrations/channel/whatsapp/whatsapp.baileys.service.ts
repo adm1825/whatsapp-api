@@ -617,8 +617,8 @@ export class BaileysStartupService extends ChannelStartupService {
       this.logger.info(`Browser: ${browser}`);
     }
 
-    // Versão do WhatsApp Web fixada: a mais recente do site quebrou o pareamento por código.
-    const version: [number, number, number] = [2, 3000, 1043857760];
+    // Versão do WhatsApp Web fixada. A 1043857760 passou a ser recusada pelo WhatsApp (405 Connection Failure) em dez/2026; a 1056491763 conecta e gera o código de pareamento.
+    const version: [number, number, number] = [2, 3000, 1056491763];
     const log = `Baileys version: ${version.join('.')}`;
 
     this.logger.info(log);
